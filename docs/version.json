@@ -1,14 +1,17 @@
 {
-  "versionCode": 81,
-  "versionName": "1.0.22",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.22-81.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.22/xinghe-1.0.22-81.apk",
+  "versionCode": 82,
+  "versionName": "1.0.23",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.23-82.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.23/xinghe-1.0.23-82.apk",
   "notes": [
-        "花销日历顶部装饰条归位到页头卡片内",
-    "日历每天的金额改成两位小数，和下方汇总一致"
+        "全应用取消按钮按下变暗/涟漪效果，底部导航保持原样",
+    "明细页「管理」改成批量选择：按日全选、全选、已选数量、删除",
+    "明细页搜索与筛选的开始/结束日期能打开日期选择器",
+    "记一笔输入金额时键盘上方不再多一条底栏",
+    "其它 Tab 用系统返回键一律回到主页"
   ],
   "force": false,
-  "sizeBytes": 13428417,
-  "sha256": "f9607103ba6ee80c294f29a3ca39fcf71b0ec5eb9615f1105beb138711cd1830",
-  "publishedAt": "2026-12-25T22:32:24.0099974+08:00"
+  "sizeBytes": 13445316,
+  "sha256": "b18e02c1edf8e602d61765b378e6c094fd1f50cb0d72f9c76f2c5fef82359ce7",
+  "publishedAt": "2026-12-25T22:59:23.7745434+08:00"
 }
