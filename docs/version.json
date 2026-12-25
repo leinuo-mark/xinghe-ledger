@@ -1,21 +1,18 @@
 {
-  "versionCode": 76,
-  "versionName": "1.0.17",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.17-76.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.17/xinghe-1.0.17-76.apk",
+  "versionCode": 77,
+  "versionName": "1.0.18",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.18-77.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.18/xinghe-1.0.18-77.apk",
   "notes": [
-        "主页按 12-24 旧版截图 1:1 复刻，模块位置误差压到 1~2dp",
-    "资产中心白胶囊不再被裁切，金额改深砖红，配色对齐截图",
-    "字重字号按截图重测缩小（指标/成就行/明细/底栏）",
-    "剩余预算未设置改紫色，预算管理前往琥珀、流水查询前往绿色",
-    "记账成就/组件中心一行缩短到 44dp，鲸鱼放大到 40dp，下方模块位置不变",
-    "收支切换胶囊单独矮到 44dp",
-    "全站卡片加顶部反光+底部内阴影，投影加大，恢复立体感",
-    "更新流程改版：点更新后显示下载进度，下好提示重启，点重启进系统安装",
-    "修复点更新没反应：补上「允许安装应用」权限，装完就能更新"
+        "记一笔：键盘弹出时保存按钮自动收起，分类和账户字段都能完整看到",
+    "字体：全站统一加粗，标题、分类名、按钮更醒目",
+    "账单详情点“编辑这笔账单”改为独立编辑页，保存后回到详情",
+    "底部导航点击有跳动动效",
+    "卡片阴影和顶部反光加重，更有立体感",
+    "整体配色加深一档，暖奶油更浓"
   ],
   "force": false,
-  "sizeBytes": 13359651,
-  "sha256": "4b74ee3b8090bf120eb693b43e50776e01e90f78c176f9f0f08caed19608b804",
-  "publishedAt": "2026-12-25T20:16:32.6583016+08:00"
+  "sizeBytes": 13369121,
+  "sha256": "8d6f846e614252395bb46fd67604f8c3bfc96946b0cf022a901dca5e51cee095",
+  "publishedAt": "2026-12-25T20:56:37.7278261+08:00"
 }
