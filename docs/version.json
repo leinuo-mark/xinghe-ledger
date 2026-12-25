@@ -1,16 +1,16 @@
 {
-  "versionCode": 79,
-  "versionName": "1.0.20",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.20-79.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.20/xinghe-1.0.20-79.apk",
+  "versionCode": 80,
+  "versionName": "1.0.21",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.21-80.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.21/xinghe-1.0.21-80.apk",
   "notes": [
-        "去掉所有卡片的深棕描边和三层重阴影，按原版网页版恢复成极淡暖棕细边 + 一层轻柔影",
-    "页面底色恢复原版三段暖奶油渐变",
-    "点「总账本」改成原版那样从账本行下面展开的白色圆角下拉面板，点外面收起",
-    "指标卡「前往 ›」恢复原版橙色小字，横幅/收支切换/日期票卡边框按原版参数还原"
+        "主页按新参考图柔和哑光改造，降低橙色饱和度",
+    "两张主卡换成实物鲸鱼插画，记账提醒图标改记事本",
+    "记账成就/组件中心/日期横幅鲸鱼全部换新",
+    "餐饮明细换浅杏双耳碗图标，金额红色虚线分隔"
   ],
   "force": false,
-  "sizeBytes": 13904348,
-  "sha256": "bc9d73fd1126cca2e7376f9e3afde361b1c35f98b59a2de1ecce8836feae32fb",
-  "publishedAt": "2026-12-25T21:52:17.7601264+08:00"
+  "sizeBytes": 13428093,
+  "sha256": "bfce943497f650944aea381893689fec7268c376a41fe828c955c66f8027906b",
+  "publishedAt": "2026-12-25T22:15:26.6549915+08:00"
 }
