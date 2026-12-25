@@ -1,0 +1,13 @@
+{
+  "versionCode": 74,
+  "versionName": "1.0.15",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.15-74.apk",
+  "notes": [
+    "主页按旧网页版还原立体感：卡片描边、外投影、顶部高光",
+    "双卡压矮到原版高度，日期横幅改为浅奶油黄渐变",
+    "全站字体换成黑体加粗"
+  ],
+  "force": false,
+  "sha256": "ff0dccd40a6b4aaa6050a262efd9572b64af51687dd9f698dd153e764fec9945",
+  "publishedAt": "2026-12-25T15:00:00+08:00"
+}
