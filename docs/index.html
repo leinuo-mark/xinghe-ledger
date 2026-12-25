@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>星河记账 · 让每一分钱都有迹可循</title>
+<meta name="description" content="星河记账 —— 暖奶油色的个人记账 App，安卓原生版免费下载。账单只存在本机，覆盖更新不丢数据。" />
+<style>
+  :root{
+    --cream1:#FDF4DF; --cream2:#F7DFB8; --card:#FFFDF8;
+    --ink:#52351B; --ink2:#8C7258; --ink3:#B49F87;
+    --orange:#F08A3E; --orange2:#F9B96B; --green:#18A67B; --red:#E3604D;
+    --line:rgba(120,80,40,.12);
+    --shadow:0 14px 28px -22px rgba(139,92,42,.7);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:linear-gradient(180deg,var(--cream1) 0%,var(--cream2) 100%);
+    background-attachment:fixed; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:40px 20px 60px}
+  header{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+  .logo{width:112px;height:112px;border-radius:30px;
+    background:linear-gradient(135deg,#FFF3DC,#F9D9A8);
+    box-shadow:0 16px 26px -15px rgba(224,122,38,.55), inset 0 1px rgba(255,255,255,.7);
+    display:grid;place-items:center}
+  h1{font-size:30px;margin:4px 0 0;letter-spacing:.5px;font-weight:800}
+  .slogan{margin:0;color:var(--ink2);font-size:15px;letter-spacing:1px}
+  .panel{margin-top:28px;background:var(--card);border:1px solid var(--line);
+    border-radius:24px;box-shadow:var(--shadow);padding:22px}
+  .verline{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .ver{font-size:24px;font-weight:800}
+  .meta{color:var(--ink3);font-size:13px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    width:100%;margin-top:16px;padding:15px 20px;border-radius:999px;
+    background:linear-gradient(135deg,var(--orange2),var(--orange));
+    color:#fff;font-size:17px;font-weight:800;text-decoration:none;
+    box-shadow:0 14px 22px -12px rgba(224,122,38,.85), inset 0 1px rgba(255,255,255,.45)}
+  .btn:active{transform:translateY(1px)}
+  .tip{margin:10px 2px 0;color:var(--ink3);font-size:12.5px;line-height:1.6}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:18px;
+    box-shadow:var(--shadow);padding:16px}
+  .feat .k{font-size:14px;font-weight:800;margin-bottom:6px}
+  .feat .v{font-size:12.5px;color:var(--ink2);line-height:1.65}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+  h2{font-size:16px;margin:30px 4px 12px;font-weight:800}
+  .log{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:18px 20px}
+  .log .item{display:flex;gap:14px;padding:10px 0;border-bottom:1px dashed rgba(180,159,135,.35)}
+  .log .item:last-child{border-bottom:0}
+  .log .ver2{flex:0 0 62px;font-weight:800;font-size:13px;color:var(--orange)}
+  .log ul{margin:0;padding-left:16px;color:var(--ink2);font-size:13px;line-height:1.8}
+  footer{margin-top:34px;text-align:center;color:var(--ink3);font-size:12px;line-height:1.9}
+  @media(max-width:640px){ .features{grid-template-columns:1fr} .wrap{padding:28px 16px 48px} h1{font-size:26px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo" aria-hidden="true">
+      <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="36" cy="40" rx="22" ry="18" fill="#9FD3F2" stroke="#5FA8CF" stroke-width="2"/>
+        <path d="M36 22c-7 0-12 4-13 9 4-2 9-3 13-3s9 1 13 3c-1-5-6-9-13-9z" fill="#BEE6FA" stroke="#5FA8CF" stroke-width="2"/>
+        <circle cx="29" cy="38" r="2.4" fill="#3E5B6E"/>
+        <circle cx="43" cy="38" r="2.4" fill="#3E5B6E"/>
+        <path d="M30 45c3 3 9 3 12 0" stroke="#3E5B6E" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="25" cy="44" r="3" fill="#F7B0B8" opacity=".7"/>
+        <circle cx="47" cy="44" r="3" fill="#F7B0B8" opacity=".7"/>
+        <path d="M58 34c4-2 8 0 9 3-3 1-6 1-9-1z" fill="#7FC4E8" stroke="#5FA8CF" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M28 21c0-3 3-5 8-5-1 3-4 5-8 5z" fill="#FFD98A" stroke="#E8AE45" stroke-width="1.6"/>
+      </svg>
+    </div>
+    <h1>星河记账</h1>
+    <p class="slogan">让每一分钱都有迹可循</p>
+  </header>
+
+  <section class="panel">
+    <div class="verline">
+      <div class="ver" id="ver">v1.0.15</div>
+      <div class="meta" id="meta">安卓原生版 · 下载后覆盖安装即可，账单数据不丢</div>
+    </div>
+    <a class="btn" id="dl" href="#">下载安装包</a>
+    <p class="tip" id="note">正在读取最新版本信息…</p>
+  </section>
+
+  <div class="features">
+    <div class="feat"><div class="k"><span class="dot" style="background:var(--green)"></span>记账很快</div><div class="v">记一笔三秒完成，收入支出分开算，分类图标带星小鲸。</div></div>
+    <div class="feat"><div class="k"><span class="dot" style="background:var(--orange)"></span>多账本</div><div class="v">总账本管总，最多 5 个子账本自动汇总，父子层级清清楚楚。</div></div>
+    <div class="feat"><div class="k"><span class="dot" style="background:var(--red)"></span>数据在你手里</div><div class="v">账单只存本机，可导出备份；覆盖安装不会清除任何记录。</div></div>
+  </div>
+
+  <h2>更新日志</h2>
+  <div class="log" id="log">
+    <div class="item"><div class="ver2">v1.0.16</div><ul>
+      <li>主页按旧网页版还原立体感：卡片描边＋外投影＋顶部高光</li>
+      <li>顶部双卡压矮到原版高度，日期横幅改为浅奶油黄渐变</li>
+      <li>全站字体换成黑体加粗，数字更醒目</li>
+    </ul></div>
+    <div class="item"><div class="ver2">v1.0.15</div><ul>
+      <li>热更新链路打通，小修复下载补丁后重启即生效</li>
+      <li>关于本机新增热更新状态，关于页可看到当前补丁版本</li>
+    </ul></div>
+    <div class="item"><div class="ver2">v1.0.14</div><ul>
+      <li>更新包改为断点续传＋SHA256 校验，避免解析安装包失败</li>
+      <li>记账页鲸鱼上移，收付款账户完整可见</li>
+    </ul></div>
+  </div>
+
+  <footer>
+    星河记账 · 个人记账工具，不联网存储你的账单<br />
+    遇到问题请到 GitHub 仓库提 Issue
+  </footer>
+</div>
+
+<script>
+(function(){
+  var verEl = document.getElementById('ver');
+  var metaEl = document.getElementById('meta');
+  var dlEl = document.getElementById('dl');
+  var noteEl = document.getElementById('note');
+
+  function fmtSize(n){
+    if(!n) return '';
+    return (n/1048576).toFixed(1) + ' MB';
+  }
+
+  fetch('version.json?t=' + Date.now(), {cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(v){
+      verEl.textContent = 'v' + (v.versionName || '');
+      dlEl.href = v.apkUrl || '#';
+      dlEl.textContent = '下载 v' + (v.versionName || '') + ' 安装包';
+      var bits = [];
+      if(v.size || v.sizeBytes) bits.push(fmtSize(v.size || v.sizeBytes));
+      if(v.publishedAt) bits.push('更新于 ' + String(v.publishedAt).slice(0,10));
+      if(bits.length) metaEl.textContent = bits.join(' · ');
+      var notes = Array.isArray(v.notes) ? v.notes : (v.notes ? [v.notes] : []);
+      noteEl.textContent = notes.length ? ('本版内容：' + notes[0]) : '安卓原生版 · 覆盖安装不会清除账单';
+    })
+    .catch(function(){
+      noteEl.textContent = '版本信息读取失败，可以直接点击上方按钮下载。';
+    });
+})();
+</script>
+</body>
+</html>
