@@ -1,16 +1,14 @@
 {
-  "versionCode": 80,
-  "versionName": "1.0.21",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.21-80.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.21/xinghe-1.0.21-80.apk",
+  "versionCode": 81,
+  "versionName": "1.0.22",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.22-81.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.22/xinghe-1.0.22-81.apk",
   "notes": [
-        "主页按新参考图柔和哑光改造，降低橙色饱和度",
-    "两张主卡换成实物鲸鱼插画，记账提醒图标改记事本",
-    "记账成就/组件中心/日期横幅鲸鱼全部换新",
-    "餐饮明细换浅杏双耳碗图标，金额红色虚线分隔"
+        "花销日历顶部装饰条归位到页头卡片内",
+    "日历每天的金额改成两位小数，和下方汇总一致"
   ],
   "force": false,
-  "sizeBytes": 13428093,
-  "sha256": "bfce943497f650944aea381893689fec7268c376a41fe828c955c66f8027906b",
-  "publishedAt": "2026-12-25T22:15:26.6549915+08:00"
+  "sizeBytes": 13428417,
+  "sha256": "f9607103ba6ee80c294f29a3ca39fcf71b0ec5eb9615f1105beb138711cd1830",
+  "publishedAt": "2026-12-25T22:32:24.0099974+08:00"
 }
