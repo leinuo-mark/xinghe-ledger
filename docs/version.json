@@ -1,18 +1,16 @@
 {
-  "versionCode": 77,
-  "versionName": "1.0.18",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.18-77.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.18/xinghe-1.0.18-77.apk",
+  "versionCode": 78,
+  "versionName": "1.0.19",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.19-78.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.19/xinghe-1.0.19-78.apk",
   "notes": [
-        "记一笔：键盘弹出时保存按钮自动收起，分类和账户字段都能完整看到",
-    "字体：全站统一加粗，标题、分类名、按钮更醒目",
-    "账单详情点“编辑这笔账单”改为独立编辑页，保存后回到详情",
-    "底部导航点击有跳动动效",
-    "卡片阴影和顶部反光加重，更有立体感",
-    "整体配色加深一档，暖奶油更浓"
+        "底部导航栏加高一点，主页「支出/收入切换、花销日历、搜索」三个模块整体上移，上下留白一样宽",
+    "页面背景色恢复成原来的暖奶油色",
+    "点「总账本」弹出的切换账本改成旧网页版样式：总账本橙色卡、子账本带引导线和标签、每本都显示笔数和收支",
+    "卡片深棕描边更明显、阴影更重，整体更有立体感"
   ],
   "force": false,
-  "sizeBytes": 13369121,
-  "sha256": "8d6f846e614252395bb46fd67604f8c3bfc96946b0cf022a901dca5e51cee095",
-  "publishedAt": "2026-12-25T20:56:37.7278261+08:00"
+  "sizeBytes": 13380987,
+  "sha256": "1f08cedbeddaf1c97ecc40388260c205b41203ab056b21a42f15eae0072e0249",
+  "publishedAt": "2026-12-25T21:32:26.5062621+08:00"
 }
