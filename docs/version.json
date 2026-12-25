@@ -1,16 +1,13 @@
 {
-  "versionCode": 75,
-  "versionName": "1.0.16",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.16-75.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.16/xinghe-1.0.16-75.apk",
+  "versionCode": 76,
+  "versionName": "1.0.17",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.17-76.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.17/xinghe-1.0.17-76.apk",
   "notes": [
-    "主页按旧网页版还原立体感：卡片描边、外投影、顶部高光",
-    "顶部双卡压矮到 80dp，鲸鱼与金额字号同步收小",
-    "日期横幅换成原版浅奶油黄渐变，鲸鱼缩小不再压字",
-    "全站字体换成黑体加粗，数字更醒目"
+    "主页按 12-24 旧版截图做 1:1 复刻：模块位置误差压到 1~2dp",\n    "资产中心白胶囊不再被卡片下沿裁掉，金额改深砖红、配色对齐截图",\n    "字重字号整体按截图墨迹重测缩小（指标/成就行/明细/底栏）",\n    "剩余预算「未设置」改紫色，预算管理前往琥珀、流水查询前往绿色",\n    "记账成就/组件中心一行缩短到 44dp，鲸鱼放大到 40dp，下方模块位置不变",\n    "收支切换胶囊单独矮到 44dp",\n    "全站卡片加顶部反光+底部内阴影，投影加大，恢复立体感",\n    "餐饮图标重画成宽口浅碗+两道热气"
   ],
   "force": false,
-  "sizeBytes": 13010646,
-  "sha256": "1cbf8d887ad1a00c6efe3edd04b0c37107645a24a834759f255cb209d0db9154",
-  "publishedAt": "2026-12-25T15:20:00+08:00"
+  "sizeBytes": 13793030,
+  "sha256": "1e034e87451ec7ff0668c4bb2102c89591a61ce9d743d67f054546b551ee0d32",
+  "publishedAt": "2026-12-25T19:54:34.2820442+08:00"
 }
