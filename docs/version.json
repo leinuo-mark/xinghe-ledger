@@ -2,6 +2,7 @@
   "versionCode": 75,
   "versionName": "1.0.16",
   "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.16-75.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.16/xinghe-1.0.16-75.apk",
   "notes": [
     "主页按旧网页版还原立体感：卡片描边、外投影、顶部高光",
     "顶部双卡压矮到 80dp，鲸鱼与金额字号同步收小",
