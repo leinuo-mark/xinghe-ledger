@@ -1,15 +1,18 @@
 {
-  "versionCode": 85,
-  "versionName": "1.0.26",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.26-85.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.26/xinghe-1.0.26-85.apk",
+  "versionCode": 86,
+  "versionName": "1.0.27",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.27-86.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.27/xinghe-1.0.27-86.apk",
   "notes": [
-        "二级页「每日走势」柱状图改细：整月固定格，柱子 5dp",
-    "全站星小鲸去重：同一屏不再出现两只一样的鲸（预算/日历/主页/成就/备份/账本/提醒）",
-    "资产中心按方案 B 重做：净资产卡+结余率、资产构成堆叠条与可点图例、四张账户卡、最近变动 3 笔"
+        "资产中心「按账户」可点进账户详情，看净值和账户流水",
+    "提醒时间精确到每分钟，不再只能 5 分钟一档",
+    "修复统计页点进子账本后总账本显示 0 笔",
+    "每日走势改成可左右滑动的日期柱状图，今天固定在最右并高亮",
+    "我的页版本号和数据说明固定在页面底部",
+    "修复到点完全不提醒：精确闹钟、每次响后自动排下一次，开机/覆盖安装/改时间/打开 App 都会自动恢复"
   ],
   "force": false,
-  "sizeBytes": 13481615,
-  "sha256": "1e74900daf91a3a5a142ae1349ce7533a2cba4922bffef99aad9330a4b0e81c6",
-  "publishedAt": "2026-12-26T14:44:40.9464599+08:00"
+  "sizeBytes": 14092939,
+  "sha256": "13496c3e290d455e64ebf8964a5a248c084fc53a3c66ffb44e4fc62a616d0985",
+  "publishedAt": "2026-12-26T15:20:39.8535948+08:00"
 }
