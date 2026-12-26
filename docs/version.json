@@ -1,18 +1,18 @@
 {
-  "versionCode": 92,
-  "versionName": "1.1.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/lsCP6m25Nw",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.5-92.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.5/xinghe-1.1.5-92.apk",
+  "versionCode": 93,
+  "versionName": "1.1.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/niBu9mZNv3",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.6-93.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.6/xinghe-1.1.6-93.apk",
   "notes": [
-        "删除键盘上方 10/20/50/100 快捷金额整行",
-    "点数字键盘右上角星小鲸可收起键盘",
-    "月度账单可生成竖版图片：分享到微信等、保存相册，点空白退出，每次生成都留记录可回看",
-    "桌面小组件扩到 8 套皮肤：每套 7 项数据 + 本月花得最多前三，修复 App 内点添加无反应并加引导",
-    "新增 3 张星小鲸插画：抱樱花、抱海螺、戴皇冠"
+        "“我的”页顶部改为头像 + 昵称：点头像可从 8 个内置星小鲸或相册选图，带金色皇冠头像框",
+    "点昵称弹小卡片：上面改名（最多 12 字），下面换颜色，共 18 种（金/黄/彩色渐变/黑/银灰/森林绿等）",
+    "桌面小组件“花得最多”改为固定一行，分类之间用与文字同色的细竖线分隔，4×3 不再裁字",
+    "8 套组件在系统组件选择页显示各自名称与对应预览图，不再全部一样",
+    "月度账单图片重做 1080×1920：所有文字在安全区内，页脚不再贴底，版式更紧凑"
   ],
   "force": false,
-  "sizeBytes": 15034423,
-  "sha256": "76c0ba489479e5e834b969d38872773f847c6bed27ff0721509167e4af4310c0",
-  "publishedAt": "2026-12-26T19:01:30.0838515+08:00"
+  "sizeBytes": 15311277,
+  "sha256": "3b1abd00a021850b06fe34b94d15c82ce716061d40ff07f8dda2fea6f91ae693",
+  "publishedAt": "2026-12-26T19:45:08.3515566+08:00"
 }
