@@ -1,18 +1,17 @@
 {
-  "versionCode": 93,
-  "versionName": "1.1.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/niBu9mZNv3",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.6-93.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.6/xinghe-1.1.6-93.apk",
+  "versionCode": 94,
+  "versionName": "1.1.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/MSw5C5U3kz",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.7-94.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.7/xinghe-1.1.7-94.apk",
   "notes": [
-        "“我的”页顶部改为头像 + 昵称：点头像可从 8 个内置星小鲸或相册选图，带金色皇冠头像框",
-    "点昵称弹小卡片：上面改名（最多 12 字），下面换颜色，共 18 种（金/黄/彩色渐变/黑/银灰/森林绿等）",
-    "桌面小组件“花得最多”改为固定一行，分类之间用与文字同色的细竖线分隔，4×3 不再裁字",
-    "8 套组件在系统组件选择页显示各自名称与对应预览图，不再全部一样",
-    "月度账单图片重做 1080×1920：所有文字在安全区内，页脚不再贴底，版式更紧凑"
+        "“我的”页昵称往下移了 12dp，和头像圆圈中心对齐，不再贴着顶部",
+    "统计页「分类占比」改为最大余数法取整：同一组分类相加恰好 100.0%，不会出现 100.1% 或 99.9%",
+    "「收支构成」页各分类百分比同步改成同一套算法，全部分类加起来正好 100.0%",
+    "统计页分类占比不再只显示前 4 个，分类多时也全部列出，保证显示出来的合计是 100%"
   ],
   "force": false,
-  "sizeBytes": 15311277,
-  "sha256": "3b1abd00a021850b06fe34b94d15c82ce716061d40ff07f8dda2fea6f91ae693",
-  "publishedAt": "2026-12-26T19:45:08.3515566+08:00"
+  "sizeBytes": 15312773,
+  "sha256": "9ac54e5d4c6a904c9595beaacb017b87907f825d7b8d0f150557563198014821",
+  "publishedAt": "2026-12-26T20:00:25.6797302+08:00"
 }
