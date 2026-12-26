@@ -1,17 +1,20 @@
 {
-  "versionCode": 88,
-  "versionName": "1.1.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/smOcFHkg5l",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.1-88.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.1/xinghe-1.1.1-88.apk",
+  "versionCode": 89,
+  "versionName": "1.1.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/8rYtLpCzE0",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.2-89.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.2/xinghe-1.1.2-89.apk",
   "notes": [
-        "下载换国内 CDN 首选线路，速度从 ~0.3MB/s 提到 2MB/s 以上；Cloudflare、GitHub 依次兜底",
-    "下载框显示实时速度，连接 20 秒 / 读取 60 秒超时，慢网不再轻易报「下载超时」",
-    "失败自动切换下一条线路，失败立刻删掉半包，不再越下越大",
-    "每次更新前自动清历史安装包，App 启动时也清一次；设置页新增「清理更新包」，点一下就能释放空间"
+        "「我的」页重做：一块长方形工具面板，里面横条排 数据体检 / 月度账单 / 备份状态与提醒 / 分类管理 / 桌面小组件 / 设置 / 关于星河记账，面板内可上下滑动",
+    "面板底部两行版本说明固定在卡内底部，不跟着列表滚动，卡片到导航栏的距离照主页「当日明细」",
+    "设置页精简：分类管理、数据备份、恢复备份、记账提醒、关于星河记账都挪到「我的」面板，设置里只留记账偏好、应用锁、导出 CSV、检查更新、清理更新包",
+    "新增「备份状态与提醒」：显示上次备份时间与天数，备份 JSON 成功后自动记录，7 天没备份发一条普通通知（每天最多一次，可关）",
+    "新增「数据体检」：自动查重复账单、异常大额、缺分类/账户、未来日期，点任意一笔可直接进去改",
+    "新增「月度账单」：按月汇总收入支出结余，点月份展开记账天数、日均支出和花得最多的分类",
+    "新增「桌面小组件」：奶油暖橘 / 薄荷青绿 / 夜空星河三种样式，显示本月支出、结余和今日支出，换样式桌面自动更新"
   ],
   "force": false,
-  "sizeBytes": 13531075,
-  "sha256": "dc494fa19f8668cd55ecc5a6f6156c26d34537259b815b528f4d76a722c7f5ab",
-  "publishedAt": "2026-12-26T16:47:23.2270835+08:00"
+  "sizeBytes": 14220884,
+  "sha256": "3a4145d9cb3a8c7ee0baa334b6967e856cb9bbc9ce6ce9ddfa27fcd6057c1da8",
+  "publishedAt": "2026-12-26T17:34:10.7205856+08:00"
 }
