@@ -1,18 +1,18 @@
 {
   "versionCode": 90,
   "versionName": "1.1.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/GX9moT7ZSO",
+  "apkUrl": "https://aka.doubaocdn.com/s/Ga2ZeiVSeN",
   "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.3-90.apk",
   "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.3/xinghe-1.1.3-90.apk",
   "notes": [
         "金额键盘升级：按键震动 + 按下缩小回弹",
     "每个键加小鲸鱼头 / 星星 / 水滴装饰",
-    "点键特效：星星洒落 + 水花涟漪 + 鲸鱼头弹跳冒泡",
+    "点击特效：星星洒落 + 水花涟漪（鲸鱼头只跟键缩放）",
     "右上角星小鲸固定不动",
     "设置新增「按键振动」开关"
   ],
   "force": false,
-  "sizeBytes": 13719804,
-  "sha256": "5f790001ca0d711392d3eb12de825c4ca090d399eb2870ac5a9861903db1663d",
-  "publishedAt": "2026-12-26T18:03:16.2745035+08:00"
+  "sizeBytes": 13718917,
+  "sha256": "eeca9262eb0f4efbd524793301b323c3bdbdedd4983b598b8f1871ca6b574edc",
+  "publishedAt": "2026-12-26T18:17:52.6702683+08:00"
 }
