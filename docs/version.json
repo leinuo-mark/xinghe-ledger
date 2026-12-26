@@ -1,18 +1,17 @@
 {
-  "versionCode": 86,
-  "versionName": "1.0.27",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.27-86.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.27/xinghe-1.0.27-86.apk",
+  "versionCode": 87,
+  "versionName": "1.1.0",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.0-87.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.0/xinghe-1.1.0-87.apk",
   "notes": [
-        "资产中心「按账户」可点进账户详情，看净值和账户流水",
-    "提醒时间精确到每分钟，不再只能 5 分钟一档",
-    "修复统计页点进子账本后总账本显示 0 笔",
-    "每日走势改成可左右滑动的日期柱状图，今天固定在最右并高亮",
-    "我的页版本号和数据说明固定在页面底部",
-    "修复到点完全不提醒：精确闹钟、每次响后自动排下一次，开机/覆盖安装/改时间/打开 App 都会自动恢复"
+        "账本改名：输入框可正常点击输入，弹层打开自动聚焦并弹出键盘",
+    "提醒时间：时、分改为无限滚轮，中央固定选择框，滑进框内即选中；小时 00-23、分钟 00-59 循环",
+    "统计页「账本概览」右上角「管理」可点击，进入账本管理",
+    "「我的」页底部版本号与说明文字上方分隔线去掉",
+    "全站内置数字键盘统一带星小鲸，按键时鲸鱼弹跳并洒出星星"
   ],
   "force": false,
-  "sizeBytes": 14092939,
-  "sha256": "13496c3e290d455e64ebf8964a5a248c084fc53a3c66ffb44e4fc62a616d0985",
-  "publishedAt": "2026-12-26T15:20:39.8535948+08:00"
+  "sizeBytes": 13715507,
+  "sha256": "fa1028544ea875932b24b05805aa9068035b7dd976fd963ebf69522629ceba3f",
+  "publishedAt": "2026-12-26T16:03:00.3981638+08:00"
 }
