@@ -1,15 +1,15 @@
 {
-  "versionCode": 84,
-  "versionName": "1.0.25",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.25-84.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.25/xinghe-1.0.25-84.apk",
+  "versionCode": 85,
+  "versionName": "1.0.26",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.26-85.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.26/xinghe-1.0.26-85.apk",
   "notes": [
-        "记一笔金额改成星小鲸数字键盘（10/20/50/100 快捷），不再弹系统键盘",
-    "键盘右侧加星小鲸装饰，预算弹层同步同一套键盘",
-    "每次启动自动备份数据库（保留 3 份）+ 打开即合并 WAL，修复升级后可能显示 0 笔的问题"
+        "二级页「每日走势」柱状图改细：整月固定格，柱子 5dp",
+    "全站星小鲸去重：同一屏不再出现两只一样的鲸（预算/日历/主页/成就/备份/账本/提醒）",
+    "资产中心按方案 B 重做：净资产卡+结余率、资产构成堆叠条与可点图例、四张账户卡、最近变动 3 笔"
   ],
   "force": false,
-  "sizeBytes": 14145497,
-  "sha256": "df97c2739ee98cda86df76eed9e9dab9bd9f6f20d80732a87ef878b34ecd71a0",
-  "publishedAt": "2026-12-26T13:40:23.9105333+08:00"
+  "sizeBytes": 13481615,
+  "sha256": "1e74900daf91a3a5a142ae1349ce7533a2cba4922bffef99aad9330a4b0e81c6",
+  "publishedAt": "2026-12-26T14:44:40.9464599+08:00"
 }
