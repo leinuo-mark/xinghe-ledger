@@ -1,17 +1,17 @@
 {
-  "versionCode": 87,
-  "versionName": "1.1.0",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.0-87.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.0/xinghe-1.1.0-87.apk",
+  "versionCode": 88,
+  "versionName": "1.1.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/smOcFHkg5l",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.1-88.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.1/xinghe-1.1.1-88.apk",
   "notes": [
-        "账本改名：输入框可正常点击输入，弹层打开自动聚焦并弹出键盘",
-    "提醒时间：时、分改为无限滚轮，中央固定选择框，滑进框内即选中；小时 00-23、分钟 00-59 循环",
-    "统计页「账本概览」右上角「管理」可点击，进入账本管理",
-    "「我的」页底部版本号与说明文字上方分隔线去掉",
-    "全站内置数字键盘统一带星小鲸，按键时鲸鱼弹跳并洒出星星"
+        "下载换国内 CDN 首选线路，速度从 ~0.3MB/s 提到 2MB/s 以上；Cloudflare、GitHub 依次兜底",
+    "下载框显示实时速度，连接 20 秒 / 读取 60 秒超时，慢网不再轻易报「下载超时」",
+    "失败自动切换下一条线路，失败立刻删掉半包，不再越下越大",
+    "每次更新前自动清历史安装包，App 启动时也清一次；设置页新增「清理更新包」，点一下就能释放空间"
   ],
   "force": false,
-  "sizeBytes": 13715507,
-  "sha256": "fa1028544ea875932b24b05805aa9068035b7dd976fd963ebf69522629ceba3f",
-  "publishedAt": "2026-12-26T16:03:00.3981638+08:00"
+  "sizeBytes": 13531075,
+  "sha256": "dc494fa19f8668cd55ecc5a6f6156c26d34537259b815b528f4d76a722c7f5ab",
+  "publishedAt": "2026-12-26T16:47:23.2270835+08:00"
 }
