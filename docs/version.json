@@ -1,16 +1,18 @@
 {
-  "versionCode": 91,
-  "versionName": "1.1.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/TQxEvXSsO8",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.4-91.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.4/xinghe-1.1.4-91.apk",
+  "versionCode": 92,
+  "versionName": "1.1.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/lsCP6m25Nw",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.5-92.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.5/xinghe-1.1.5-92.apk",
   "notes": [
-        "版本号规则调整：以后每改一次都递增版本",
-    "本版与 1.1.3 最终包内容一致（键盘鲸鱼头放大版）",
-    "仅版本号 +1，确保能检测到更新"
+        "删除键盘上方 10/20/50/100 快捷金额整行",
+    "点数字键盘右上角星小鲸可收起键盘",
+    "月度账单可生成竖版图片：分享到微信等、保存相册，点空白退出，每次生成都留记录可回看",
+    "桌面小组件扩到 8 套皮肤：每套 7 项数据 + 本月花得最多前三，修复 App 内点添加无反应并加引导",
+    "新增 3 张星小鲸插画：抱樱花、抱海螺、戴皇冠"
   ],
   "force": false,
-  "sizeBytes": 13601595,
-  "sha256": "6bd1cf5f1f6ce098967bde8cc0896de69e37be31f4959fbc305c08469327152b",
-  "publishedAt": "2026-12-26T18:24:12.6445210+08:00"
+  "sizeBytes": 15034423,
+  "sha256": "76c0ba489479e5e834b969d38872773f847c6bed27ff0721509167e4af4310c0",
+  "publishedAt": "2026-12-26T19:01:30.0838515+08:00"
 }
