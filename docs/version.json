@@ -1,20 +1,18 @@
 {
-  "versionCode": 89,
-  "versionName": "1.1.2",
-  "apkUrl": "https://aka.doubaocdn.com/s/8rYtLpCzE0",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.2-89.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.2/xinghe-1.1.2-89.apk",
+  "versionCode": 90,
+  "versionName": "1.1.3",
+  "apkUrl": "https://aka.doubaocdn.com/s/GX9moT7ZSO",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.3-90.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.3/xinghe-1.1.3-90.apk",
   "notes": [
-        "「我的」页重做：一块长方形工具面板，里面横条排 数据体检 / 月度账单 / 备份状态与提醒 / 分类管理 / 桌面小组件 / 设置 / 关于星河记账，面板内可上下滑动",
-    "面板底部两行版本说明固定在卡内底部，不跟着列表滚动，卡片到导航栏的距离照主页「当日明细」",
-    "设置页精简：分类管理、数据备份、恢复备份、记账提醒、关于星河记账都挪到「我的」面板，设置里只留记账偏好、应用锁、导出 CSV、检查更新、清理更新包",
-    "新增「备份状态与提醒」：显示上次备份时间与天数，备份 JSON 成功后自动记录，7 天没备份发一条普通通知（每天最多一次，可关）",
-    "新增「数据体检」：自动查重复账单、异常大额、缺分类/账户、未来日期，点任意一笔可直接进去改",
-    "新增「月度账单」：按月汇总收入支出结余，点月份展开记账天数、日均支出和花得最多的分类",
-    "新增「桌面小组件」：奶油暖橘 / 薄荷青绿 / 夜空星河三种样式，显示本月支出、结余和今日支出，换样式桌面自动更新"
+        "金额键盘升级：按键震动 + 按下缩小回弹",
+    "每个键加小鲸鱼头 / 星星 / 水滴装饰",
+    "点键特效：星星洒落 + 水花涟漪 + 鲸鱼头弹跳冒泡",
+    "右上角星小鲸固定不动",
+    "设置新增「按键振动」开关"
   ],
   "force": false,
-  "sizeBytes": 14220884,
-  "sha256": "3a4145d9cb3a8c7ee0baa334b6967e856cb9bbc9ce6ce9ddfa27fcd6057c1da8",
-  "publishedAt": "2026-12-26T17:34:10.7205856+08:00"
+  "sizeBytes": 13719804,
+  "sha256": "5f790001ca0d711392d3eb12de825c4ca090d399eb2870ac5a9861903db1663d",
+  "publishedAt": "2026-12-26T18:03:16.2745035+08:00"
 }
