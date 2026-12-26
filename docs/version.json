@@ -1,18 +1,15 @@
 {
-  "versionCode": 83,
-  "versionName": "1.0.24",
-  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.24-83.apk",
-  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.24/xinghe-1.0.24-83.apk",
+  "versionCode": 84,
+  "versionName": "1.0.25",
+  "apkUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.0.25-84.apk",
+  "mirrorUrl": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.0.25/xinghe-1.0.25-84.apk",
   "notes": [
-        "预算金额改为自带数字键盘，能直接输入金额",
-    "统计页收支概览支持按日、按月、按年切换",
-    "收支构成、收支趋势页面加星小鲸横幅插画",
-    "关于本机改名为关于星河记账",
-    "明细批量管理的勾选圆点移到每行最左边",
-    "全局彻底关闭按钮按下变暗与涟漪"
+        "记一笔金额改成星小鲸数字键盘（10/20/50/100 快捷），不再弹系统键盘",
+    "键盘右侧加星小鲸装饰，预算弹层同步同一套键盘",
+    "每次启动自动备份数据库（保留 3 份）+ 打开即合并 WAL，修复升级后可能显示 0 笔的问题"
   ],
   "force": false,
-  "sizeBytes": 13989972,
-  "sha256": "1a1a07a8cc485ec9a463ec35803511675ccfabf1ed46acdfa39ce6aeb6e7c793",
-  "publishedAt": "2026-12-26T13:09:54.6997705+08:00"
+  "sizeBytes": 14145497,
+  "sha256": "df97c2739ee98cda86df76eed9e9dab9bd9f6f20d80732a87ef878b34ecd71a0",
+  "publishedAt": "2026-12-26T13:40:23.9105333+08:00"
 }
