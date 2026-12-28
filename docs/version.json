@@ -1,17 +1,18 @@
 {
   "versionCode": 95,
   "versionName": "1.1.8",
-  "apkUrl": "https://aka.doubaocdn.com/s/sBNoKfeSVz",
+  "apkUrl": "https://aka.doubaocdn.com/s/xxNR9bVoI8",
   "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.8-95.apk",
   "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.8/xinghe-1.1.8-95.apk",
   "notes": [
-        "设置页新增「导出完整备份 / 导入备份」，我的页改为「备份与恢复」",
-    "完整备份为 zip：账单、账本与子账本、自定义分类、预算、全部设置、相册头像原图、月度账单历史图片",
-    "导入支持覆盖恢复与合并导入两种方式，覆盖前会清空本机数据，合并保留本机设置并补入缺失记录",
-    "换手机安装后进设置选 zip 即可恢复，旧版 JSON 备份仍可导入"
+        "设置页新增“数据导入”，支持覆盖恢复与合并导入两种模式",
+    "完整备份升级为 zip：账单、账本、分类、预算、设置、自定义头像图片、月度账单历史图片全部打包",
+    "覆盖恢复会清理旧头像与旧账单图片，换机后导入即可完整还原",
+    "修复子账本/独立账本无法删除的问题：账本管理新增删除入口，删除时流水自动移到默认账本，账单不丢",
+    "账本行操作改为单行显示，避免名称被挤换行"
   ],
   "force": false,
-  "sizeBytes": 15349692,
-  "sha256": "82e41f9a82a4d191571ea6611f3b89f6a6c7903ef209a337c122c7e628e6fdb2",
-  "publishedAt": "2026-12-28T14:53:33.3136688+08:00"
+  "sizeBytes": 16013444,
+  "sha256": "4f3d886bb77f7d595da9af147dd8ce051722a1764f89c997d8d1a727ac6601e3",
+  "publishedAt": "2026-12-28T15:05:18.5775773+08:00"
 }
