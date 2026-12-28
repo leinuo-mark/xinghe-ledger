@@ -1,17 +1,17 @@
 {
-  "versionCode": 94,
-  "versionName": "1.1.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/MSw5C5U3kz",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.7-94.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.7/xinghe-1.1.7-94.apk",
+  "versionCode": 95,
+  "versionName": "1.1.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/sBNoKfeSVz",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.8-95.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.8/xinghe-1.1.8-95.apk",
   "notes": [
-        "“我的”页昵称往下移了 12dp，和头像圆圈中心对齐，不再贴着顶部",
-    "统计页「分类占比」改为最大余数法取整：同一组分类相加恰好 100.0%，不会出现 100.1% 或 99.9%",
-    "「收支构成」页各分类百分比同步改成同一套算法，全部分类加起来正好 100.0%",
-    "统计页分类占比不再只显示前 4 个，分类多时也全部列出，保证显示出来的合计是 100%"
+        "设置页新增「导出完整备份 / 导入备份」，我的页改为「备份与恢复」",
+    "完整备份为 zip：账单、账本与子账本、自定义分类、预算、全部设置、相册头像原图、月度账单历史图片",
+    "导入支持覆盖恢复与合并导入两种方式，覆盖前会清空本机数据，合并保留本机设置并补入缺失记录",
+    "换手机安装后进设置选 zip 即可恢复，旧版 JSON 备份仍可导入"
   ],
   "force": false,
-  "sizeBytes": 15312773,
-  "sha256": "9ac54e5d4c6a904c9595beaacb017b87907f825d7b8d0f150557563198014821",
-  "publishedAt": "2026-12-26T20:00:25.6797302+08:00"
+  "sizeBytes": 15349692,
+  "sha256": "82e41f9a82a4d191571ea6611f3b89f6a6c7903ef209a337c122c7e628e6fdb2",
+  "publishedAt": "2026-12-28T14:53:33.3136688+08:00"
 }
