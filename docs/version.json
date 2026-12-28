@@ -1,19 +1,16 @@
 {
-  "versionCode": 96,
-  "versionName": "1.1.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/Cc2qFIjMXj",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.1.9-96.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.1.9/xinghe-1.1.9-96.apk",
+  "versionCode": 97,
+  "versionName": "1.2.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/fQVoiKTFA3",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.0-97.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.0/xinghe-1.2.0-97.apk",
   "notes": [
-        "设置页新增“数据导入”，支持覆盖恢复与合并导入两种模式",
-    "完整备份升级为 zip：账单、账本、分类、预算、设置、自定义头像图片、月度账单历史图片全部打包",
-    "覆盖恢复会清理旧头像与旧账单图片，换机后导入即可完整还原",
-    "修复子账本/独立账本无法删除的问题：账本管理新增删除入口，删除时流水自动移到默认账本，账单不丢",
-    "账本行操作改为单行显示，避免名称被挤换行",
-    "改用正式包发布，安装包体积降到约11.9MB，下载更稳"
+        "记账页：餐饮/交通/购物分类图标换成手绘插画奶油小纸牌，选中后不再在图标上打勾",
+    "当日明细：票根加入纸纹与凸起图标阴影，卡片内可上下滑动查看今天最近 5 笔",
+    "保存按钮：轻点一次就触发果冻回弹，保存成功后暖杏猫爪圆章盖下，停留片刻再渐隐收起"
   ],
   "force": false,
-  "sizeBytes": 11887467,
-  "sha256": "b63f2fe04d8f8bf6a8f1c21291beb986b3669c03d81545a02e6b5680a6f78008",
-  "publishedAt": "2026-12-28T15:11:41.0204596+08:00"
+  "sizeBytes": 12215701,
+  "sha256": "06dd67bce5c56cd34f304aed6428cf09028033ec71f5dacdebfb2467ae5f34a6",
+  "publishedAt": "2026-12-28T22:07:08.3458713+08:00"
 }
