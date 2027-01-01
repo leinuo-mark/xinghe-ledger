@@ -1,16 +1,16 @@
 {
-  "versionCode": 97,
-  "versionName": "1.2.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/fQVoiKTFA3",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.0-97.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.0/xinghe-1.2.0-97.apk",
+  "versionCode": 98,
+  "versionName": "1.2.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/9Gbru9fUUj",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.1-98.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.1/xinghe-1.2.1-98.apk",
   "notes": [
-        "记账页：餐饮/交通/购物分类图标换成手绘插画奶油小纸牌，选中后不再在图标上打勾",
-    "当日明细：票根加入纸纹与凸起图标阴影，卡片内可上下滑动查看今天最近 5 笔",
-    "保存按钮：轻点一次就触发果冻回弹，保存成功后暖杏猫爪圆章盖下，停留片刻再渐隐收起"
+        "全站换成羊年星小羊主题：启动页、主页、空态、数字键盘、搜索和头像选项都换上了星小羊，背景换成浅色月牙云朵",
+    "分类图标整套重做：24 枚奶油羊毛云小纸牌，把羊角、羊毛云和星点融进餐饮、交通、购物等分类造型",
+    "分类管理页、记账、明细、账单详情、预算管理、统计和月度账单同步换新"
   ],
   "force": false,
-  "sizeBytes": 12215701,
-  "sha256": "06dd67bce5c56cd34f304aed6428cf09028033ec71f5dacdebfb2467ae5f34a6",
-  "publishedAt": "2026-12-28T22:07:08.3458713+08:00"
+  "sizeBytes": 14067250,
+  "sha256": "9f1ac705d69ab6316e152ab81efbcbae80824a780cb5e24d8b6ecfe989c7c8cf",
+  "publishedAt": "2027-01-01T19:25:32.5178691+08:00"
 }
