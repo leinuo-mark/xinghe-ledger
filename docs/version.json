@@ -1,17 +1,16 @@
 {
-  "versionCode": 100,
-  "versionName": "1.2.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/U5UtVhrUIm",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.3-100.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.3/xinghe-1.2.3-100.apk",
+  "versionCode": 101,
+  "versionName": "1.2.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/espeTMaF7U",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.4-101.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.4/xinghe-1.2.4-101.apk",
   "notes": [
-        "主题色全站联动升级：按钮、选中态、开关、进度条、图表、图标底色、数字键盘保存键等统一跟随所选主题色，页面背景与卡片保持浅奶油羊年风",
-    "新增 6 套主题色卡：星橙、玫瑰、琥珀、青草、海盐、星云，色卡即实际强调色，设置页色本翻页切换更顺手",
-    "桌面小组件 8 套皮肤与系统组件预览图、月度账单分享图全部换成星小羊",
-    "清理旧星小鲸素材与旧文案，修复过期热更新配置，移除冗余代码并优化对比度"
+        "底部导航换成更紧凑的羊毛云托盘：云包缩小、整体下移，首页「当日明细」卡片留出更多空间，不再被底栏挤占",
+    "统计页「分类占比」与收支构成页的「羊毛云团盘」重做材质：奶油色云环、柔和投影、扇区厚度与内阴影、毛毡纤维纹理，点选扇区仍会弹起并在环心切换分类",
+    "底部导航的云托盘、选中云垫和中间「记账」圆钮补上软阴影、球面高光与毛毡质感，保留原有图标与点击区域"
   ],
   "force": false,
-  "sizeBytes": 12580380,
-  "sha256": "db08c7c9c9746f415db63e6c61159bd7dc6a9fc3f283ea3636c6dfbaf90e365a",
-  "publishedAt": "2027-01-01T20:23:02.8971924+08:00"
+  "sizeBytes": 12593478,
+  "sha256": "2c9052d1aa374b0b90c3bef631ca65d2e6d2664d13187d8b7c3da2b0790b113b",
+  "publishedAt": "2027-01-01T22:17:14.4671283+08:00"
 }
