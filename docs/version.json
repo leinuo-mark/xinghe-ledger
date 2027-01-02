@@ -1,16 +1,16 @@
 {
-  "versionCode": 108,
-  "versionName": "1.2.11",
-  "apkUrl": "https://aka.doubaocdn.com/s/4iwIv6X7Zs",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.11-108.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.11/xinghe-1.2.11-108.apk",
+  "versionCode": 109,
+  "versionName": "1.2.12",
+  "apkUrl": "https://aka.doubaocdn.com/s/p5fr6aYBHC",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.12-109.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.12/xinghe-1.2.12-109.apk",
   "notes": [
-        "修复部分手机输入法组词时点添加没反应：键盘完成键也能直接添加",
-    "添加成功后自动收起键盘并滚动到列表底部，新增分类一眼可见",
-    "重名分类和数据库保存失败会明确提示，不再误报成功"
+        "分类管理图标面板每个图标下方显示名字，选图标时一眼看清是哪个",
+    "添加分类更稳：键盘完成键可直接提交，加完自动收键盘并滚到新分类",
+    "重名分类和保存失败会明确提示"
   ],
   "force": false,
-  "sizeBytes": 12621056,
-  "sha256": "df5430623aa13d9bcfb90fa24ca05c92cc2315e8ca8140e5ebec3ca8e7b1d5bb",
-  "publishedAt": "2027-01-02T15:17:51.2715524+08:00"
+  "sizeBytes": 12621109,
+  "sha256": "2a5654313bd0e21595053e79c612e56fe77c95e36e39e9b05e1185a944844ed3",
+  "publishedAt": "2027-01-02T15:29:43.8054087+08:00"
 }
