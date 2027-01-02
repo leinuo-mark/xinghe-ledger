@@ -1,18 +1,17 @@
 {
-  "versionCode": 106,
-  "versionName": "1.2.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/0GUbjdbk2M",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.9-106.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.9/xinghe-1.2.9-106.apk",
+  "versionCode": 107,
+  "versionName": "1.2.10",
+  "apkUrl": "https://aka.doubaocdn.com/s/zuRtWECapH",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.10-107.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.10/xinghe-1.2.10-107.apk",
   "notes": [
-        "分类管理：内置分类和自定义分类一样可以删除（右侧「内置」改成红色「删除」，带确认框）；删除只隐藏该分类，不删历史账单，已记的账单照常保留并显示为「其他」",
-    "记一笔页的分类选择里不再出现已删除的分类；删掉默认分类后自动落到第一个可用分类，编辑旧账单保持原分类不变",
-    "收入、支出两个页签的内置分类都能删；只剩最后一个分类时不显示删除，避免没有分类可选",
-    "删除记录保存在设置 hiddenCats 里，完全退出重开仍生效，完整备份/恢复会一起带上",
-    "其余内容与 1.2.8 一致：简洁奶油底五页签底栏、首页当日明细锁定 1.2.0 长度 661px、记账页保存按钮不遮挡账本卡片"
+        "新增「回本计划」：首页原来的记账成就入口替换为回本横幅，点进去可添加物品和买入成本；记收入时备注里只要包含物品全名（例如相机租金）就自动计入回本金额，支出不参与计算；同名物品不能重复添加，可展开查看关联的收入记录，删除物品不会删除已有账单",
+    "修复分类管理无法添加分类：软键盘弹出时输入区域自动上移不再挡住添加按钮，添加成功后提示新分类在列表底部",
+    "回本物品随完整备份导出/导入，覆盖恢复和合并导入都会保留；数据库平滑升级，不清空任何账单",
+    "其余与 1.2.9 一致：内置分类可删除、简洁奶油底五页签、首页当日明细锁定 661px、记账保存按钮不遮挡账户选择"
   ],
   "force": false,
-  "sizeBytes": 12596462,
-  "sha256": "7cf3c96d523c3d46159c6bf57990e9017271d1fea892ddb6c9bc61f56532101d",
-  "publishedAt": "2027-01-02T14:30:30.7785244+08:00"
+  "sizeBytes": 12617802,
+  "sha256": "471f14a8a4a35e942d271c2d2fb12bf6349b5cbb42989611e8dabf5b37ef04c9",
+  "publishedAt": "2027-01-02T15:02:55.8156882+08:00"
 }
