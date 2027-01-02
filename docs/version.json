@@ -1,18 +1,18 @@
 {
-  "versionCode": 105,
-  "versionName": "1.2.8",
-  "apkUrl": "https://aka.doubaocdn.com/s/VdMnDYMUAA",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.8-105.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.8/xinghe-1.2.8-105.apk",
+  "versionCode": 106,
+  "versionName": "1.2.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/0GUbjdbk2M",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.9-106.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.9/xinghe-1.2.9-106.apk",
   "notes": [
-        "底部导航退回到稳定简洁的奶油底五页签（主页 / 明细 / 记账 / 统计 / 我的），选中项浅橙胶囊；云朵、抽纸等实验性导航全部去掉",
-    "首页「当日明细」长度按 1.2.0 正式版实测长度锁定：1080×2376 模拟器下顶部 y=1430、底边 y=2090、实高 661px，并永久保持不变",
-    "底栏高度配合 1.2.0 口径（1dp 分割线 + 53dp 页签行），首页底部留白 16dp",
-    "记账页保存按钮继续下移到底栏上方，不再遮挡「记账账本」卡片和账户选择",
-    "明细页左右留白 16dp，与 1.2.0 一致"
+        "分类管理：内置分类和自定义分类一样可以删除（右侧「内置」改成红色「删除」，带确认框）；删除只隐藏该分类，不删历史账单，已记的账单照常保留并显示为「其他」",
+    "记一笔页的分类选择里不再出现已删除的分类；删掉默认分类后自动落到第一个可用分类，编辑旧账单保持原分类不变",
+    "收入、支出两个页签的内置分类都能删；只剩最后一个分类时不显示删除，避免没有分类可选",
+    "删除记录保存在设置 hiddenCats 里，完全退出重开仍生效，完整备份/恢复会一起带上",
+    "其余内容与 1.2.8 一致：简洁奶油底五页签底栏、首页当日明细锁定 1.2.0 长度 661px、记账页保存按钮不遮挡账本卡片"
   ],
   "force": false,
-  "sizeBytes": 12595276,
-  "sha256": "6d7a058e9943c75091bdb9c5a74c78e2bab05d1cd3563f031131687e236f2971",
-  "publishedAt": "2027-01-02T14:14:55.6231757+08:00"
+  "sizeBytes": 12596462,
+  "sha256": "7cf3c96d523c3d46159c6bf57990e9017271d1fea892ddb6c9bc61f56532101d",
+  "publishedAt": "2027-01-02T14:30:30.7785244+08:00"
 }
