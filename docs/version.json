@@ -1,17 +1,18 @@
 {
-  "versionCode": 104,
-  "versionName": "1.2.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/PmcT6RVWPx",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.7-104.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.7/xinghe-1.2.7-104.apk",
+  "versionCode": 105,
+  "versionName": "1.2.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/VdMnDYMUAA",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.8-105.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.8/xinghe-1.2.8-105.apk",
   "notes": [
-        "首页「当日明细」卡片高度改为 580px（1.2.6 是 561px，多 19px），卡片和底栏之间不再留一条空白背景，底栏位置不动",
-    "底部导航按确认的「羊毛云朵托盘」概念图重画：整条奶油云连成一片剪影，7 个顶部大云瓣 + 5 个底部云瓣共用一道纵向渐变，去掉一颗颗独立高光白球；选中页签是淡紫四瓣云垫，中间「记账」是紫色圆钮坐在一小团白云上",
-    "记账页保存按钮下移到底部（底栏正上方），打开记账页时不再压住上面的「记账账本」卡片和账户选择",
-    "统计页与收支构成页羊毛云团盘材质保持不变"
+        "底部导航退回到稳定简洁的奶油底五页签（主页 / 明细 / 记账 / 统计 / 我的），选中项浅橙胶囊；云朵、抽纸等实验性导航全部去掉",
+    "首页「当日明细」长度按 1.2.0 正式版实测长度锁定：1080×2376 模拟器下顶部 y=1430、底边 y=2090、实高 661px，并永久保持不变",
+    "底栏高度配合 1.2.0 口径（1dp 分割线 + 53dp 页签行），首页底部留白 16dp",
+    "记账页保存按钮继续下移到底栏上方，不再遮挡「记账账本」卡片和账户选择",
+    "明细页左右留白 16dp，与 1.2.0 一致"
   ],
   "force": false,
-  "sizeBytes": 12592551,
-  "sha256": "70df143c2ed8b6ef12b2acd4b764f38f9316b3f2359003e9348cb99476def76c",
-  "publishedAt": "2027-01-02T13:48:45.2973326+08:00"
+  "sizeBytes": 12595276,
+  "sha256": "6d7a058e9943c75091bdb9c5a74c78e2bab05d1cd3563f031131687e236f2971",
+  "publishedAt": "2027-01-02T14:14:55.6231757+08:00"
 }
