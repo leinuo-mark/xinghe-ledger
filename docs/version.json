@@ -1,16 +1,17 @@
 {
-  "versionCode": 103,
-  "versionName": "1.2.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/MyWzHPCEYV",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.6-103.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.6/xinghe-1.2.6-103.apk",
+  "versionCode": 104,
+  "versionName": "1.2.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/PmcT6RVWPx",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.7-104.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.7/xinghe-1.2.7-104.apk",
   "notes": [
-        "恢复首页「当日明细」改版前的固定长度：底栏占位从 84dp 收回 80dp（和羊毛云改版前旧底栏同高），当日明细卡片高度回到改版前的长度（561px，与 1.2.4 相同，比 1.2.5 多 12px）",
-    "底栏羊毛云朵不再缩小或压扁：云托盘、云包、选中云垫、记账圆钮、图标和毛毡阴影质感全部保留 1.2.3 的绘制尺寸，只是整体下移 4dp，底部云包自然落在系统手势区里",
+        "首页「当日明细」卡片高度改为 580px（1.2.6 是 561px，多 19px），卡片和底栏之间不再留一条空白背景，底栏位置不动",
+    "底部导航按确认的「羊毛云朵托盘」概念图重画：整条奶油云连成一片剪影，7 个顶部大云瓣 + 5 个底部云瓣共用一道纵向渐变，去掉一颗颗独立高光白球；选中页签是淡紫四瓣云垫，中间「记账」是紫色圆钮坐在一小团白云上",
+    "记账页保存按钮下移到底部（底栏正上方），打开记账页时不再压住上面的「记账账本」卡片和账户选择",
     "统计页与收支构成页羊毛云团盘材质保持不变"
   ],
   "force": false,
-  "sizeBytes": 12593551,
-  "sha256": "8479fba317b0936ad11a24bf1062b4cd968fc5689bc4caed950602a660063d47",
-  "publishedAt": "2027-01-02T13:30:08.0659564+08:00"
+  "sizeBytes": 12592551,
+  "sha256": "70df143c2ed8b6ef12b2acd4b764f38f9316b3f2359003e9348cb99476def76c",
+  "publishedAt": "2027-01-02T13:48:45.2973326+08:00"
 }
