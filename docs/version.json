@@ -1,16 +1,15 @@
 {
-  "versionCode": 101,
-  "versionName": "1.2.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/espeTMaF7U",
-  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.4-101.apk",
-  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.4/xinghe-1.2.4-101.apk",
+  "versionCode": 102,
+  "versionName": "1.2.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/cCzoxGQFYU",
+  "mirrorUrl": "https://tiana-v74ufe6d7d7y.pages.dev/xinghe-1.2.5-102.apk",
+  "mirrorUrl2": "https://github.com/leinuo-mark/xinghe-ledger/releases/download/v1.2.5/xinghe-1.2.5-102.apk",
   "notes": [
-        "底部导航换成更紧凑的羊毛云托盘：云包缩小、整体下移，首页「当日明细」卡片留出更多空间，不再被底栏挤占",
-    "统计页「分类占比」与收支构成页的「羊毛云团盘」重做材质：奶油色云环、柔和投影、扇区厚度与内阴影、毛毡纤维纹理，点选扇区仍会弹起并在环心切换分类",
-    "底部导航的云托盘、选中云垫和中间「记账」圆钮补上软阴影、球面高光与毛毡质感，保留原有图标与点击区域"
+        "恢复首页「当日明细」之前的固定长度和高度：撤销 1.2.4 把底部导航压矮、再在顶部留白的压缩布局，底栏高度、云包、按钮、图标与间距全部还原到 1.2.3 的固定尺寸（底栏 84dp），「当日明细」卡片位置和高度与 1.2.3 完全一致",
+    "保留 1.2.4 的羊毛云材质：底部导航云托盘、选中云垫、记账圆钮的软阴影、球面高光与毛毡纹理，以及统计页、收支构成页羊毛云团盘的厚度、投影和质感"
   ],
   "force": false,
-  "sizeBytes": 12593478,
-  "sha256": "2c9052d1aa374b0b90c3bef631ca65d2e6d2664d13187d8b7c3da2b0790b113b",
-  "publishedAt": "2027-01-01T22:17:14.4671283+08:00"
+  "sizeBytes": 12593465,
+  "sha256": "956328fa002c74c470f20569f4d47f0d7a7ece36c365aa14c21544b88f98f217",
+  "publishedAt": "2027-01-02T13:14:59.1619623+08:00"
 }
